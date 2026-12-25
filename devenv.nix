@@ -24,5 +24,7 @@
   git-hooks.hooks.nixfmt.enable = true;
   git-hooks.hooks.prettier.enable = true;
 
+  claude.code.enable = true;
+
   # See full reference at https://devenv.sh/reference/options/
 }

@@ -195,3 +195,7 @@ lerna-debug.log*
 
 # misc
 .DS_Store
+
+#claude
+.claude
+.mcp.json

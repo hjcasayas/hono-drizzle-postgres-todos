@@ -4,7 +4,9 @@
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc -p tsconfig.build.json",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@hono/node-server": "^2.1.4",
@@ -13,6 +15,7 @@
   "devDependencies": {
     "@hono/cli": "^1.0.0",
     "@types/node": "^26.1.1",
+    "prettier": "3.10.1",
     "tsx": "^4.23.0",
     "typescript": "^7.0.2"
   }

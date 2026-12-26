@@ -1,0 +1,6 @@
+.devenv/
+.devcontainer/
+dist/
+node_modules/
+pnpm-lock.yaml
+devenv.lock

@@ -25,7 +25,15 @@
 
   # https://devenv.sh/git-hooks/
   git-hooks.hooks.nixfmt.enable = true;
-  git-hooks.hooks.prettier.enable = true;
+  # Formatting rules live in .prettierrc.json; the hook uses the project's
+  # pinned prettier so editor, `pnpm format` and `devenv test` agree.
+  git-hooks.hooks.prettier = {
+    enable = true;
+    settings = {
+      configPath = ".prettierrc.json";
+      binPath = "./node_modules/.bin/prettier";
+    };
+  };
 
   claude.code.enable = true;
 

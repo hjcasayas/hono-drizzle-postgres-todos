@@ -13,6 +13,7 @@
   packages = [
     pkgs.git
     pkgs.git-lfs
+    pkgs.claude-code
   ];
 
   # https://devenv.sh/languages/

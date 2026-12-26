@@ -8,6 +8,9 @@ inputs:
     inputs:
       nixpkgs:
         follows: nixpkgs
+nixpkgs:
+  permitted_unfree_packages:
+    - claude-code
 # If you're using non-OSS software, you can set allow_unfree to true.
 # allow_unfree: true
 

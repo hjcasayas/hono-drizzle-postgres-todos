@@ -6,15 +6,23 @@
     "build": "tsc -p tsconfig.build.json",
     "start": "node dist/index.js",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "db:generate:migration": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "tsx ./scripts/seed.script.ts"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.4",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "1.0.0-rc.6",
     "hono": "^5.0.0"
   },
   "devDependencies": {
     "@hono/cli": "^1.0.0",
     "@types/node": "^26.1.1",
+    "drizzle-kit": "1.0.0-rc.6",
+    "drizzle-seed": "1.0.0-rc.5",
     "prettier": "3.10.1",
     "tsx": "^4.23.0",
     "typescript": "^7.0.2"

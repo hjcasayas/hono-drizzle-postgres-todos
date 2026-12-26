@@ -22,6 +22,14 @@
 
   # https://devenv.sh/services/
   services.postgres.enable = true;
+  services.postgres.initialDatabases = [
+    {
+      name = "todos";
+      user = "postgres";
+      pass = "postgres";
+    }
+  ];
+  services.postgres.listen_addresses = "127.0.0.1";
 
   # https://devenv.sh/git-hooks/
   git-hooks.hooks.nixfmt.enable = true;

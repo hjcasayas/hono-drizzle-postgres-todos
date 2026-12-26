@@ -10,6 +10,6 @@
     "jsxImportSource": "hono/jsx",
     "noEmit": true
   },
-  "include": ["src/**/*", "drizzle.config.ts"],
+  "include": ["src/**/*", "drizzle.config.ts", "scripts/**/*"],
   "exclude": ["node_modules"]
 }
